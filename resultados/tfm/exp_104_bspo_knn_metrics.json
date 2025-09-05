@@ -1,0 +1,32 @@
+{
+  "n_features_total": 3600,
+  "n_features_selected": 16,
+  "selected_indices_0_based": [
+    82,
+    120,
+    325,
+    381,
+    409,
+    1270,
+    1458,
+    2003,
+    2162,
+    2585,
+    2710,
+    2799,
+    2874,
+    3250,
+    3258,
+    3296
+  ],
+  "k": 13,
+  "metric": "euclidean",
+  "scaled": true,
+  "accuracy": 0.7808988764044944,
+  "kappa": 0.6695859114707282,
+  "labels_order": [
+    0,
+    1,
+    2
+  ]
+}
